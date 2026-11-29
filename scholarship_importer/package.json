@@ -1,0 +1,15 @@
+{
+  "name": "scholarship_importer",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "import": "node import_scholarships.js"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parser": "^3.2.1",
+    "firebase-admin": "^14.5.0"
+  }
+}
